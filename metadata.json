@@ -1,0 +1,5 @@
+{
+  "name": "Bazar Smart SMK N 1 Purbalingga",
+  "description": "Aplikasi voting digital untuk kegiatan Bazar Gembira SMK Negeri 1 Purbalingga. Mendukung voting siswa umum, penilaian konten oleh guru PKWU, dan penilaian rasa oleh guru Kuliner.",
+  "requestFramePermissions": []
+}
